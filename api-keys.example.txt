@@ -1,0 +1,7 @@
+# API Keys Configuration File
+# Format: ServiceName: api-key
+# Lines starting with # are comments and will be ignored
+
+ChatGPT: sk-your-openai-key-here
+Claude: sk-ant-your-anthropic-key-here
+Gemini: AIza-your-google-ai-key-here

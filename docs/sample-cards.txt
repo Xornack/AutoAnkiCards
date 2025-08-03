@@ -1,0 +1,23 @@
+// Basic Cards (Question[TAB]Answer format)
+What is the chemical symbol for gold?	Au
+Who wrote "To Kill a Mockingbird"?	Harper Lee
+What year did World War II end?	1945
+What is the largest planet in our solar system?	Jupiter
+
+// Cloze Cards ({{c1::deletion}} format)
+The {{c1::heart}} pumps blood through the cardiovascular system
+{{c1::Photosynthesis}} is the process by which plants convert {{c2::sunlight}} into energy
+The {{c1::CPU}} is often called the {{c2::brain}} of the computer
+
+// Multi-cloze with context
+In the year {{c1::1969}}, {{c2::Neil Armstrong}} became the first person to walk on the {{c3::moon}}
+The programming language {{c1::Python}} was created by {{c2::Guido van Rossum}} in {{c3::1991}}
+
+// Reverse-style cards
+Paris	Capital of France
+France	Country whose capital is Paris
+
+// Technical cards with formatting
+What does HTML stand for?	HyperText Markup Language
+What is the time complexity of binary search?	O(log n)
+What HTTP status code indicates "Not Found"?	404

@@ -1,0 +1,30 @@
+{
+  "name": "anki-card-generator",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A secure web-based application that transforms raw text into properly formatted Anki flashcards using AI models",
+  "main": "index.html",
+  "scripts": {
+    "test": "node --experimental-vm-modules node_modules/.bin/jest",
+    "dev": "python3 -m http.server 8000",
+    "start": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "anki",
+    "flashcards",
+    "ai",
+    "education"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^30.0.5"
+  },
+  "jest": {
+    "moduleNameMapper": {
+      "^(\\.{1,2}/.*)\\.js$": "$1"
+    },
+    "testEnvironment": "jsdom"
+  }
+}
